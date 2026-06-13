@@ -1,4 +1,4 @@
-package me.instrumentalityi.__REPO_NAME_LOWER__.paper;
+package me.instrumentalityi.football.paper;
 
 import dev.morphia.Datastore;
 import me.instrumentalityi.dataapi.common.DataModule;
@@ -14,9 +14,9 @@ import revxrsal.commands.Lamp;
 import revxrsal.commands.bukkit.BukkitLamp;
 import revxrsal.commands.bukkit.actor.BukkitCommandActor;
 
-public class __REPO_NAME__Plugin extends JavaPlugin {
+public class FootballPlugin extends JavaPlugin {
 
-    private static __REPO_NAME__Plugin INSTANCE;
+    private static FootballPlugin INSTANCE;
 
     private Lamp<BukkitCommandActor> commandHandler;
 

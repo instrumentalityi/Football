@@ -14,7 +14,7 @@ allprojects {
     apply(plugin: "com.gradleup.shadow")
     apply(plugin: "net.kyori.blossom")
 
-    group = "me.instrumentalityi.__REPO_NAME_LOWER__"
+    group = "me.instrumentalityi.football"
 
     repositories {
         mavenCentral()

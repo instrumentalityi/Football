@@ -1,0 +1,3 @@
+rootProject.name = '__REPO_NAME__'
+include 'common'
+include 'paper'
